@@ -51,11 +51,11 @@ This uses the vanilla attribute minecraft:generic.attack_speed to reduce the tim
 # Enchants
 The enchants are not required and if you don't want your item to have any enchants you can just remove this section but if you want to add enchants the enchants name are just the regular vanilla ones and if there is a space in the name the space just needs to be replaced with an underscore(`_`).
 # Lore
-The lore is not needed and if you don't want your custom item to have any lore you can just remove this section, but like the name the lore has support for all the colour codes & 1-0 a-f and support for formatting codes & k-0 and the amount of lore you can add is not limited by the plugin but by what you can have in minecraft. Each line of lore is surrounded by quotation marks(`"`) and you can have different formatting for each line if you want and multiple formats happening in a single line as well.
+The lore is not needed and if you don't want your custom item to have any lore you can just remove this section, but like the name the lore has support for all the colour codes & 1-0 a-f and support for formatting codes & k-0 and the amount of lore you can add is not limited by the plugin but by what you can have in Minecraft. Each line of lore is surrounded by quotation marks(`"`) and you can have different formatting for each line if you want and multiple formats happening in a single line as well.
 # unbreakable
 The unbreakable section is just a boolean value (true or false) and it just applies the item flag to make the item unbreakable
 # Attributes
-These attributes are the custom attributes that have been created using this plugin and they will be formatted a little differently depending on which attribute you want to use on the item, for more detail on each of the attributes please go to that section of the wiki._Still thinking about how to properly write this section out._
+These attributes are the custom attributes that have been created using this plugin and they will be formatted a little differently depending on which attribute you want to use on the item, for more detail on each of the attributes please go to that section of the wiki. _Still thinking about how to properly write this section out._
 # Required
 This section is where you put any custom items that are required for crafting this custom item, if you don't require custom items to craft this item then you don't need this section. The formatting for this section is just the name of the item and separating the items by a comma(`,`).
 # Ingredients
