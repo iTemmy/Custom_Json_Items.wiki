@@ -55,7 +55,7 @@ The lore is not needed and if you don't want your custom item to have any lore y
 # unbreakable
 The unbreakable section is just a boolean value (true or false) and it just applies the item flag to make the item unbreakable
 # Attributes
-These attributes are the custom attributes that have been created using this plugin and they will be formatted a little differently depending on which attribute you want to use on the item, for more detail on each of the attributes please go to that section of the wiki.
+These attributes are the custom attributes that have been created using this plugin and they will be formatted a little differently depending on which attribute you want to use on the item, for more detail on each of the attributes please go to that section of the wiki._Still thinking about how to properly write this section out._
 # Required
 This section is where you put any custom items that are required for crafting this custom item, if you don't require custom items to craft this item then you don't need this section. The formatting for this section is just the name of the item and separating the items by a comma(`,`).
 # Ingredients
