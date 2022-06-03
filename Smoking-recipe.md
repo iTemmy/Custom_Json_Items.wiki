@@ -22,7 +22,6 @@
     "requires": "exampleItem2,exampleItem3"
     "smoking": {
       "input": "EXAMPLEITEM2"
-      "result": "EXAMPLEITEM3"
       "experience": 30.0
       "cookingTime": 5
     }
